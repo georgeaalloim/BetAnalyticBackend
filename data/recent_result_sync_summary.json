@@ -4,11 +4,9 @@
   "thesportsdb_matches": 0,
   "api_football_matches": 0,
   "scorer_sets_saved": 0,
-  "requests_used": 7,
+  "requests_used": 2,
   "updated_fixture_ids": [],
   "warnings": [
-    "TheSportsDB search απέτυχε για OFI - Iraklis 1908: 429 Client Error: Too Many Requests for url: https://www.thesportsdb.com/api/v1/json/123/searchevents.php?e=OFI_vs_Iraklis_1908&d=2026-12-06",
-    "TheSportsDB search απέτυχε για OFI - Iraklis 1908: 429 Client Error: Too Many Requests for url: https://www.thesportsdb.com/api/v1/json/123/searchevents.php?e=OFI_vs_Iraklis&d=2026-12-06",
-    "TheSportsDB search απέτυχε για OFI - Iraklis 1908: 429 Client Error: Too Many Requests for url: https://www.thesportsdb.com/api/v1/json/123/searchevents.php?e=OFI_vs_POT_Iraklis&d=2026-12-06"
+    "API-Football date fallback 2026-12-06 απέτυχε: API-Football errors: {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}"
   ]
 }
