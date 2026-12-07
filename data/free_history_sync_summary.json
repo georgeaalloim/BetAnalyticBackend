@@ -1,13 +1,13 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-06T12:33:09.824189Z",
+  "generated_at": "2026-12-07T14:08:40.713614Z",
   "recent_result_sync": {
-    "checked": 1,
+    "checked": 0,
     "updated": 0,
     "thesportsdb_matches": 0,
     "api_football_matches": 0,
     "scorer_sets_saved": 0,
-    "requests_used": 2,
+    "requests_used": 0,
     "updated_fixture_ids": [],
     "warnings": []
   },
